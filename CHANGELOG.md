@@ -1,0 +1,28 @@
+# Changelog
+
+Clipper updates itself. Every time it starts (and every 6 hours) it checks this repo's latest release and installs it if it's newer.
+
+## 1.0.0
+
+First public release.
+
+- Always-on instant replay of your whole monitor, using OBS Studio as a hidden engine.
+- On-demand screen recording (**Alt+F6** to start/stop) with the same settings as clips.
+- Hotkeys: **Alt+F8** saves a clip, **Alt+F6** records, **Alt+F7** opens the panel. All can be changed.
+- Identify button: shows each screen's number and which one is being recorded.
+- Panel opens instantly (kept ready in the background), over borderless games without minimizing them, and gives focus back to the game when closed.
+- Over fullscreen games the panel opens without taking focus, so the game doesn't minimize.
+- Live mic level meter (Settings → Audio) with too quiet / good / too loud guidance.
+- Settings split into tabs: Video, Audio, Saving, Hotkeys, App.
+- Clip lengths: 15s, 30s, 1m, 2m, 5m.
+- Multiple audio tracks: full mix, separate desktop and mic, plus up to 3 app tracks.
+- Mic is locked to your actual device and never follows Windows default changes. If another app switches or mutes it, it's restored automatically.
+- Optional mic level lock and mic noise suppression.
+- AV1 / HEVC / H.264 on the GPU with automatic fallback, and 5 quality steps.
+- Custom save folder and naming scheme with tokens and subfolders.
+- Popup on the captured monitor with a thumbnail, auto-hides, and has Copy / Play / Folder buttons.
+- Panel with recent clips: inline player, trim, copy to clipboard, rename, delete to Recycle Bin.
+- Accent themes (Blue, No color, Violet, Emerald, Crimson, Amber, Custom) and clip sounds (None, Click, Pop, Blip, Chime, Shutter).
+- Auto clean-up by folder size or age.
+- Starts with Windows, guardian process that relaunches it if it ever dies, self-installs to `%LOCALAPPDATA%\Programs\Clipper`, auto-updates from GitHub releases.
+- `Clipper.exe --clip`, `--record`, `--panel` and `--identify` for scripts and Stream Deck.
