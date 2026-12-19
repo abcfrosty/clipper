@@ -2,6 +2,10 @@
 
 Clipper updates itself. Every time it starts (and every 6 hours) it checks this repo's latest release and installs it if it's newer.
 
+## 1.0.3
+
+- If a clip ever fails because OBS didn't write the file, Clipper now restarts the capture engine automatically so the next clip works.
+
 ## 1.0.2
 
 - Fixed: the Identify screen numbers now disappear after a few seconds instead of staying up.
