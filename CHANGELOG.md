@@ -2,6 +2,10 @@
 
 Clipper updates itself. Every time it starts (and every 6 hours) it checks this repo's latest release and installs it if it's newer.
 
+## 1.0.1
+
+- Tray icon tooltip now shows the Clipper version.
+
 ## 1.0.0
 
 First public release.
