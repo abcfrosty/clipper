@@ -2,6 +2,10 @@
 
 Clipper updates itself. Every time it starts (and every 6 hours) it checks this repo's latest release and installs it if it's newer.
 
+## 1.0.5
+
+- Updates never restart Clipper in the middle of a game any more. Clipper still updates itself when it starts; while it's running it checks every 20 minutes, and when a new version is out the panel shows **"Clipper X is ready - Restart now"**. One click updates and restarts in a few seconds.
+
 ## 1.0.4
 
 - Fixed: Clipper could interfere with fullscreen games (e.g. the cursor disappearing in Minecraft / Lunar Client). The hidden panel was kept as an invisible "always on top" window, which games treat as covering them. It is now fully hidden when closed.
