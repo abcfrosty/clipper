@@ -2,6 +2,11 @@
 
 Clipper updates itself. Every time it starts (and every 6 hours) it checks this repo's latest release and installs it if it's newer.
 
+## 1.0.4
+
+- Fixed: Clipper could interfere with fullscreen games (e.g. the cursor disappearing in Minecraft / Lunar Client). The hidden panel was kept as an invisible "always on top" window, which games treat as covering them. It is now fully hidden when closed.
+- When a fullscreen game is on your capture screen, the clip popup and the panel now appear on another screen, labelled with the screen the clip came from (e.g. "On Screen 1"). With only one screen, the popup is skipped during fullscreen so the game is never interrupted (the clip sound still plays).
+
 ## 1.0.3
 
 - If a clip ever fails because OBS didn't write the file, Clipper now restarts the capture engine automatically so the next clip works.
