@@ -2,6 +2,10 @@
 
 Clipper updates itself. Every time it starts (and every 6 hours) it checks this repo's latest release and installs it if it's newer.
 
+## 1.0.7
+
+- Fixed: clips could come out black when a game was in exclusive fullscreen (1.0.6). Clipper still records your whole screen with Desktop Duplication (desktop, windows, borderless games), and now has a Game Capture layer underneath it that automatically fills in whenever an exclusive-fullscreen game is in front. Neither method touches your mouse cursor, so the cursor fix from 1.0.6 stays.
+
 ## 1.0.6
 
 - Fixed: the mouse cursor disappearing in fullscreen games (Minecraft / Lunar Client and others) while Clipper was running. Clipper now records your screen with Desktop Duplication instead of Windows Graphics Capture, which interfered with games' cursors. It still records your whole screen - desktop and games alike - and falls back automatically on PCs where Desktop Duplication can't work.
