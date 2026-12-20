@@ -2,6 +2,10 @@
 
 Clipper updates itself. Every time it starts (and every 6 hours) it checks this repo's latest release and installs it if it's newer.
 
+## 1.0.6
+
+- Fixed: the mouse cursor disappearing in fullscreen games (Minecraft / Lunar Client and others) while Clipper was running. Clipper now records your screen with Desktop Duplication instead of Windows Graphics Capture, which interfered with games' cursors. It still records your whole screen - desktop and games alike - and falls back automatically on PCs where Desktop Duplication can't work.
+
 ## 1.0.5
 
 - Updates never restart Clipper in the middle of a game any more. Clipper still updates itself when it starts; while it's running it checks every 20 minutes, and when a new version is out the panel shows **"Clipper X is ready - Restart now"**. One click updates and restarts in a few seconds.
