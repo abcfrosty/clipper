@@ -2,13 +2,13 @@
 
 Clipper updates itself. Every time it starts it installs the latest release from this repo. While it's running it checks every 20 minutes and offers the update in the panel.
 
-## 1.0.8
+## 1.0.9
 
 - Fixed frozen clips in fullscreen games. The screen recording could get stuck on one picture and stay that way.
 - Fullscreen games are now recorded straight from the game. Everything else still records your whole screen.
 - Clipper keeps checking that the recording moves when your screen does, and repairs it within seconds if it doesn't.
 - If a game blocks recording completely, the clip popup now says so.
-- If Clipper gets stuck while starting, it now restarts itself.
+- Fixed Clipper sometimes getting stuck while starting. Recording now starts even if its window is slow to load.
 
 ## 1.0.7
 
