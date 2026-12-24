@@ -98,7 +98,7 @@ Clipper.exe --identify   show each screen's number
 - Settings are split into tabs: Video, Audio, Saving, Hotkeys, App.
 - Your recent clips with thumbnails: play inline, trim, copy (then paste straight into Discord), show in folder, rename, delete.
 - Accent colors: Blue, No color, Violet, Emerald, Crimson, Amber, or any custom color. The UI always stays black.
-- Clip and screenshot sounds: None, Click, Pop, Blip, Chime, or Shutter.
+- Clip sound: None, Click, Pop, Blip, Chime, or Shutter. Screenshots use the same sound, or none.
 - Popup on or off, and how long it stays.
 
 ## Troubleshooting

@@ -2,6 +2,10 @@
 
 Clipper updates itself. Every time it starts it installs the latest release from this repo. While it's running it checks every 20 minutes and offers the update in the panel.
 
+## 1.1.1
+
+- Screenshots now play the same sound as your clips. You can turn it off in Settings → App → Screenshot sound.
+
 ## 1.1.0
 
 - New: screenshots. Press **PrtSc**, the screen freezes, drag over the area you want, then copy it (Enter) or save it (Ctrl+S). Pick the name, folder and PNG or JPG right there.
