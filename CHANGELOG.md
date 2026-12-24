@@ -2,6 +2,13 @@
 
 Clipper updates itself. Every time it starts it installs the latest release from this repo. While it's running it checks every 20 minutes and offers the update in the panel.
 
+## 1.1.0
+
+- New: screenshots. Press **PrtSc**, the screen freezes, drag over the area you want, then copy it (Enter) or save it (Ctrl+S). Pick the name, folder and PNG or JPG right there.
+- Screenshots of fullscreen games use the game's live picture, not the old desktop picture many screenshot tools return.
+- A popup and a sound tell you when a screenshot is copied or saved. Change the sound in Settings → App.
+- Change the key in Settings → Hotkeys, and the folder and format in Settings → Saving. You can also use the tray menu or `Clipper.exe --screenshot`.
+
 ## 1.0.9
 
 - Fixed frozen clips in fullscreen games. The screen recording could get stuck on one picture and stay that way.

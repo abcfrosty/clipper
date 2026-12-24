@@ -6,7 +6,7 @@ Always-on instant replay and screen recorder for Windows. Press a key, and the l
 
 **[Download Clipper.exe (latest)](https://github.com/abcfrosty/clipper/releases/latest/download/Clipper.exe)**
 
-This repo only hosts the releases. Clipper checks it every time it starts (and every 6 hours) and updates itself.
+This repo only hosts the releases. Clipper checks it every time it starts and installs updates by itself. While running it checks every 20 minutes and offers the update in the panel.
 
 ---
 
@@ -26,15 +26,17 @@ Windows may show a SmartScreen warning the first time because the exe isn't code
 |---|---|---|
 | Save clip | **Alt + F8** | Saves the last N seconds (default 30s) |
 | Start / stop recording | **Alt + F6** | Records until you press it again, with the same quality and audio settings |
+| Screenshot | **PrtSc** | Freezes the screen. Drag over an area, then copy or save it |
 | Open / close the panel | **Alt + F7** | The panel pops up in the bottom-right corner |
 
-Both can be changed in **Settings → Hotkeys**. Click the box and press your new combo. If another app already owns a combo, Clipper tells you right there.
+All of them can be changed in **Settings → Hotkeys**. Click the box and press your new combo. If another app already owns a combo, Clipper tells you right there.
 
 You can also trigger Clipper from scripts, Stream Deck, or macros:
 
 ```
 Clipper.exe --clip       save a clip
 Clipper.exe --record     start / stop recording
+Clipper.exe --screenshot take a screenshot
 Clipper.exe --panel      open / close the panel
 Clipper.exe --identify   show each screen's number
 ```
@@ -60,6 +62,12 @@ Clipper.exe --identify   show each screen's number
 **Recording**
 - Start/stop on demand with the hotkey, the panel's Record button, or the tray. A live timer shows in the panel.
 - Same encoder, quality, audio tracks, folder and naming as clips.
+
+**Screenshots**
+- Freezes all your screens, then lets you drag, move and resize the area.
+- **Enter** copies, **Ctrl + S** saves, **Esc** goes back. Enter with nothing selected takes the whole screen.
+- Pick the name, folder and PNG or JPG when saving. The folder and format are remembered.
+- In fullscreen games it uses the game's live picture.
 
 **Audio: multiple tracks**
 - Track 1 is always the full mix (desktop audio + mic).
@@ -90,8 +98,8 @@ Clipper.exe --identify   show each screen's number
 - Settings are split into tabs: Video, Audio, Saving, Hotkeys, App.
 - Your recent clips with thumbnails: play inline, trim, copy (then paste straight into Discord), show in folder, rename, delete.
 - Accent colors: Blue, No color, Violet, Emerald, Crimson, Amber, or any custom color. The UI always stays black.
-- Clip sound: None, Click, Pop, Blip, Chime, or Shutter.
-- Clip popup on or off, and how long it stays.
+- Clip and screenshot sounds: None, Click, Pop, Blip, Chime, or Shutter.
+- Popup on or off, and how long it stays.
 
 ## Troubleshooting
 
@@ -101,7 +109,7 @@ Clipper.exe --identify   show each screen's number
 | Hotkey does nothing | Another app may own it. Settings → Hotkeys shows a warning if so. Pick another combo. |
 | Using the panel over a fullscreen game | When a fullscreen game is in front, the panel opens on top **without taking focus**, so the game doesn't minimize. Press **Esc** in the game to free your mouse, then click the panel as normal. Typing in a text box (rename, file naming) has to take focus, which some exclusive-fullscreen games react to by minimizing. For the smoothest experience use **Borderless fullscreen** (Minecraft clients: *Borderless Fullscreen* option): the panel opens over the game, your mouse is freed, and closing it puts you straight back in. |
 | Popup doesn't show over a game | Some games in *exclusive* fullscreen draw over everything. Use borderless fullscreen. Clips are still saved either way, and you'll hear the clip sound if one is on. |
-| Clip is black | Rare with multiple GPUs. Settings → Engine → **Restart**. Clipper uses Windows Graphics Capture, which handles mixed GPUs. |
+| Clip is black | Rare with multiple GPUs. Settings → Engine → **Restart**. |
 | Trim button is greyed out | Trimming uses ffmpeg. Install it (for example `winget install ffmpeg`) and reopen the panel. |
 | Something seems stuck | Tray icon → **Restart capture engine**. Logs: `%LOCALAPPDATA%\Clipper\clipper.log` |
 
