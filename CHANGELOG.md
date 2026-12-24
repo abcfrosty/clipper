@@ -2,6 +2,10 @@
 
 Clipper updates itself. Every time it starts it installs the latest release from this repo. While it's running it checks every 20 minutes and offers the update in the panel.
 
+## 1.2.0
+
+- Draw on screenshots: press **Draw** (or D) after selecting an area, pick one of 8 marker colors and circle whatever you want. Undo with the button or Ctrl+Z. The drawing is part of the picture when you copy or save it.
+
 ## 1.1.1
 
 - Screenshots now play the same sound as your clips. You can turn it off in Settings → App → Screenshot sound.

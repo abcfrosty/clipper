@@ -66,6 +66,7 @@ Clipper.exe --identify   show each screen's number
 **Screenshots**
 - Freezes all your screens, then lets you drag, move and resize the area.
 - **Enter** copies, **Ctrl + S** saves, **Esc** goes back. Enter with nothing selected takes the whole screen.
+- **Draw** (or **D**) turns on a marker with 8 colors for circling things. **Ctrl + Z** undoes.
 - Pick the name, folder and PNG or JPG when saving. The folder and format are remembered.
 - In fullscreen games it uses the game's live picture.
 
